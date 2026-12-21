@@ -30,7 +30,13 @@ export function Footer() {
       <div className="footer-main">
         <div className="footer-brand-column">
           <button className="footer-brand" onClick={() => go("/")} aria-label="Vontra home">
-            <span className="footer-brand-mark">V</span>
+            <img
+            src="/favicon.png"
+            alt=""
+            className="brand-mark"
+            width={36}
+            height={36}
+          />
             <span>Vontra</span>
           </button>
           <p className="footer-tagline">

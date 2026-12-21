@@ -21,8 +21,18 @@ export function Nav() {
   return (
     <header className="site-header">
       <nav className="site-nav" aria-label="Main navigation">
-        <button className="brand" onClick={() => go("/")} aria-label="Vontra home">
-          <span className="brand-mark">V</span>
+        <button
+          className="brand"
+          onClick={() => go("/")}
+          aria-label="Vontra home"
+        >
+          <img
+            src="/favicon.png"
+            alt=""
+            className="brand-mark"
+            width={36}
+            height={36}
+          />
           <span>Vontra</span>
         </button>
 
