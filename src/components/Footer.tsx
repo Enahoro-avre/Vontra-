@@ -43,7 +43,7 @@ export function Footer() {
             A clearer way to present, review and discover investment track records.
           </p>
           <a className="footer-email" href="mailto:info@vontra.capital">
-            <Mail size={15} /> Stanley@vontra.capital
+            <Mail size={15} />info@vontra.capital
           </a>
         </div>
 

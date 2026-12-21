@@ -61,7 +61,7 @@ export function Waitlist() {
           <section className="waitlist-panel">
             <div className="waitlist-photo" role="img" aria-label="Modern financial district skyline at dusk">
               <div className="photo-overlay" />
-              <div className="photo-caption"><span className="photo-icon"><Sparkles size={16} /></span><div><strong>A clearer picture of performance.</strong><small>Trust built on evidence, not promises.</small></div></div>
+              <div className="photo-caption"><div><strong>A clearer picture of performance.</strong><small>Trust built on evidence, not promises.</small></div></div>
             </div>
             <div className="waitlist-form-wrap">
               <div className="form-kicker">THE NEXT CHAPTER STARTS HERE</div>

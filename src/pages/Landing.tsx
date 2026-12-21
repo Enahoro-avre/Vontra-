@@ -251,7 +251,7 @@ export function Landing() {
       </section>
 
       {/* ── Subscription Plans ── */}
-      <section style={{ padding: isMobile ? "40px 16px 56px" : "56px 48px 80px", maxWidth: "1280px", margin: "0 auto" }}>
+      {/* <section style={{ padding: isMobile ? "40px 16px 56px" : "56px 48px 80px", maxWidth: "1280px", margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: "40px" }}>
           <div style={{ fontSize: "11px", fontWeight: 700, color: "#0ECFB0", textTransform: "uppercase", letterSpacing: "1.5px", marginBottom: "12px" }}>Subscription Plans</div>
           <h2 style={{ fontFamily: "'Syne',sans-serif", fontSize: isMobile ? "26px" : "34px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.1, marginBottom: "10px" }}>
@@ -271,7 +271,7 @@ export function Landing() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* ── Broker Partner Section ── */}
       <section style={{ borderTop: "1px solid rgba(255,255,255,0.055)", borderBottom: "1px solid rgba(255,255,255,0.055)", background: "#0B1014" }}>
